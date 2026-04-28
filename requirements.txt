@@ -1,4 +1,4 @@
-click >= 3.0
+click >= 8.3.3
 jsonschema >= 3.2
 numpy > 1.5
 PyYAML >= 5.1
